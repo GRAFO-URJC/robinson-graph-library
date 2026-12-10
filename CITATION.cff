@@ -3,6 +3,8 @@ message: "If you use this software, please cite it as below."
 title: "robinson-graph-library: generators of Robinson dissimilarity spaces with controlled topology"
 version: 0.1.0
 license: MIT
+# DOI of all the versions in Zenodo (each version also has its own DOI)
+doi: 10.5281/zenodo.25062893
 authors:
   - family-names: Cavero
     given-names: Sergio
