@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robinson-graph-library"
+dynamic = ["version"]
+description = "Generators of Robinson dissimilarity spaces with controlled topology, perturbation and benchmark tools for seriation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Sergio Cavero", email = "sergio.cavero@urjc.es" },
+  { name = "Mauricio Soto-Gomez", email = "mauricio.soto@unimi.it" },
+  { name = "Christopher Thraves Caro", email = "cthraves@udec.cl" },
+]
+keywords = ["robinson", "seriation", "dissimilarity", "benchmark", "instance generation", "combinatorial optimization"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+  "numpy>=1.22",
+  "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+test = ["pytest>=7", "matplotlib>=3.5"]
+
+[project.scripts]
+robinson-graph = "robinson_graph_library.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/GRAFO-URJC/robinson-graph-library"
+Issues = "https://github.com/GRAFO-URJC/robinson-graph-library/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "robinson_graph_library._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+robinson_graph_library = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

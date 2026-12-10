@@ -1,0 +1,13 @@
+{
+  "kinds": ["linear", "ultrametric", "center-strict", "center-general", "merge"],
+  "sizes": [5, 10, 20, 30, 60, 90, 180],
+  "replicates": 50,
+  "densities": [0.0, 0.01, 0.02, 0.04, 0.08, 0.16, 0.36],
+  "magnitude": 0.5,
+  "weight_range": null,
+  "weight_factor": [2, 10],
+  "merge_blocks": ["linear", "ultrametric", "center-strict", "center-general"],
+  "skip_impractical": true,
+  "seed": 2026,
+  "file_format": "txt"
+}

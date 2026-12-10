@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "robinson-graph-library: generators of Robinson dissimilarity spaces with controlled topology"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Cavero
+    given-names: Sergio
+    orcid: "https://orcid.org/0000-0002-5258-5915"
+  - family-names: Soto-Gomez
+    given-names: Mauricio
+    orcid: "https://orcid.org/0000-0001-5977-9467"
+  - family-names: Thraves Caro
+    given-names: Christopher
+    orcid: "https://orcid.org/0000-0002-9909-5315"
+repository-code: "https://github.com/GRAFO-URJC/robinson-graph-library"
+keywords:
+  - seriation
+  - Robinson dissimilarity
+  - benchmark
+  - instance generation
+  - combinatorial optimization
