@@ -1,5 +1,13 @@
 # robinson-graph-library
 
+[![PyPI version](https://img.shields.io/pypi/v/robinson-graph-library.svg)](https://pypi.org/project/robinson-graph-library/)
+[![Python versions](https://img.shields.io/pypi/pyversions/robinson-graph-library.svg)](https://pypi.org/project/robinson-graph-library/)
+[![Tests](https://github.com/GRAFO-URJC/robinson-graph-library/actions/workflows/tests.yml/badge.svg)](https://github.com/GRAFO-URJC/robinson-graph-library/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/1491561782.svg)](https://zenodo.org/badge/latestdoi/1491561782)
+[![Downloads](https://static.pepy.tech/badge/robinson-graph-library/month)](https://pepy.tech/project/robinson-graph-library)
+[![GitHub stars](https://img.shields.io/github/stars/GRAFO-URJC/robinson-graph-library?style=social)](https://github.com/GRAFO-URJC/robinson-graph-library/stargazers)
+
 Generators of **Robinson dissimilarity spaces with controlled topology**, a perturbation operator,
 seriation-error evaluation, visualization and reproducible benchmark generation.
 
@@ -183,6 +191,20 @@ robinson-graph describe m40_p.txt
 robinson-graph plot m40_p.txt -o m40_p.png
 robinson-graph benchmark --config examples/benchmark_config.json -o benchmark/
 ```
+
+## Contributing
+
+Contributions are welcome.
+
+* **Bugs and questions:** open an [issue](https://github.com/GRAFO-URJC/robinson-graph-library/issues) with a
+  minimal example (generator, parameters and seed) and the version of the library (`robinson-graph --version`
+  or `robinson_graph_library.__version__`).
+* **New generators, operators or fixes:** fork the repository, create a branch and open a
+  [pull request](https://github.com/GRAFO-URJC/robinson-graph-library/pulls). Please add tests for the new
+  behaviour and check that the whole suite passes (`pip install -e ".[test]"` and `pytest`). Every
+  generator must produce a dissimilarity that is Robinsonian in its planted order.
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for details.
 
 ## Citing
 
