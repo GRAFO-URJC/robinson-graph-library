@@ -5,7 +5,7 @@
 [![Tests](https://github.com/GRAFO-URJC/robinson-graph-library/actions/workflows/tests.yml/badge.svg)](https://github.com/GRAFO-URJC/robinson-graph-library/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/1491561782.svg)](https://zenodo.org/badge/latestdoi/1491561782)
-[![Downloads](https://static.pepy.tech/badge/robinson-graph-library/month)](https://pepy.tech/project/robinson-graph-library)
+[![Downloads](https://img.shields.io/pypi/dm/robinson-graph-library.svg)](https://pypistats.org/packages/robinson-graph-library)
 [![GitHub stars](https://img.shields.io/github/stars/GRAFO-URJC/robinson-graph-library?style=social)](https://github.com/GRAFO-URJC/robinson-graph-library/stargazers)
 
 Generators of **Robinson dissimilarity spaces with controlled topology**, a perturbation operator,
